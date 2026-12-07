@@ -66,6 +66,30 @@ export function Scoreboard({ integrity, relation, decisions, last }) {
   );
 }
 
+// Papan tulis di menu awal (hanya tampil di layar lebar): 5 skor teratas.
+export function TopBoard({ scores }) {
+  const top = scores.slice(0, 5);
+  return (
+    <aside className="scoreboard menu-board">
+      <h3>Top Score</h3>
+      {top.length === 0 ? (
+        <p className="board-note">Belum ada skor. Jadilah yang pertama!</p>
+      ) : (
+        <ol className="board-rank">
+          {top.map((e, i) => (
+            <li key={e.id}>
+              <span>
+                {i + 1}. {e.name}
+              </span>
+              <b>{e.score}</b>
+            </li>
+          ))}
+        </ol>
+      )}
+    </aside>
+  );
+}
+
 function ChalkBar({ label, value, cls }) {
   return (
     <div className="chalk-bar">

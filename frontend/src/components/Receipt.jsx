@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { getMode } from "../lib/modes";
 
 const SHOW = 8; // hanya tampilkan keputusan terakhir
 const sign = (n) => (n >= 0 ? "+" : "") + n;
@@ -73,25 +74,32 @@ function FeedbackForm({ onSubmit }) {
 }
 
 export default function Receipt({
-  integrity, relation, history, lost, canFeedback, onFeedback, onClose, onRestart,
+  integrity, relation, history, lost, final, mode = "normal", playerName, result,
+  canFeedback, onFeedback, onClose, onRestart, onMenu,
 }) {
   const isLost = Boolean(lost);
+  const locked = Boolean(final) || isLost;
+  const modeCfg = getMode(mode);
   const shownHistory = history.slice(-SHOW);
   const hidden = history.length - shownHistory.length;
 
   return (
-    <div className="modal-backdrop" onClick={isLost ? undefined : onClose}>
+    <div className="modal-backdrop" onClick={locked ? undefined : onClose}>
       <div
         className="receipt"
         role="dialog"
         aria-modal="true"
         onClick={(e) => e.stopPropagation()}
       >
-        {!isLost && (
+        {!locked && (
           <button className="close" onClick={onClose} aria-label="Tutup">✕</button>
         )}
         <h2>STRUK ETIKA</h2>
         <p className="center">Split Bill · Kel. 12</p>
+        <p className="center small">
+          Pemain: {playerName}
+          {mode !== "normal" ? ` · ${modeCfg.icon} ${modeCfg.label}` : ""}
+        </p>
         <div className={"stamp " + (isLost ? "lose" : "win")}>
           {isLost ? "KALAH" : "BERTAHAN"}
         </div>
@@ -111,6 +119,29 @@ export default function Receipt({
         <p>--------------------------</p>
         <div className="row"><b>Integritas</b><b>{integrity}</b></div>
         <div className="row"><b>Relasi</b><b>{relation}</b></div>
+        {result && (
+          <>
+            <p>--------------------------</p>
+            <p className="center small">SKOR AKHIR</p>
+            <p className="score-big">{result.score}</p>
+            {result.rank === 1 ? (
+              <p className="record">🏆 REKOR BARU! 🏆</p>
+            ) : result.rank > 0 ? (
+              <p className="center small">Peringkat #{result.rank} di Top Score</p>
+            ) : (
+              <p className="center small muted">Belum masuk Top Score</p>
+            )}
+            {isLost && <p className="note center">Kalah: skor dibagi dua.</p>}
+            {result.newBadges && result.newBadges.length > 0 && (
+              <div className="new-badges">
+                <b>🏅 Lencana baru terbuka!</b>
+                {result.newBadges.map((b) => (
+                  <span key={b.id}>{b.icon} {b.title}</span>
+                ))}
+              </div>
+            )}
+          </>
+        )}
         <p>--------------------------</p>
         {isLost ? (
           <p className="reflect">{reflectLoss(lost)}</p>
@@ -127,6 +158,9 @@ export default function Receipt({
 
         <button className="primary" onClick={onRestart}>
           {isLost ? "Coba lagi" : "Main lagi"}
+        </button>
+        <button className="secondary menu-back" onClick={onMenu}>
+          🏠 Kembali ke Menu
         </button>
       </div>
     </div>

@@ -30,7 +30,7 @@ function getInfo(c, scenes, done, flags) {
 
 export default function ChatList({
   contacts,
-  scenes, done, flags, onOpen, decisions, canEnd, onReceipt, onStats,
+  scenes, done, flags, onOpen, decisions, maxDecisions, canEnd, onReceipt, onStats, onMenu, playerName,
 }) {
   const rows = contacts
     .map((c) => ({ c, ...getInfo(c, scenes, done, flags) }))
@@ -43,13 +43,20 @@ export default function ChatList({
       <div className="side-head">
         <div>
           <strong>Split Bill</strong>
-          <small>{decisions} keputusan diambil</small>
+          <small>
+            {playerName} · {maxDecisions ? `${decisions}/${maxDecisions} keputusan` : `${decisions} keputusan diambil`}
+          </small>
         </div>
-        {dbEnabled && (
-          <button className="icon-btn" onClick={onStats} aria-label="Statistik pemain">
-            📊
+        <div className="head-actions">
+          {dbEnabled && (
+            <button className="icon-btn" onClick={onStats} aria-label="Statistik pemain">
+              📊
+            </button>
+          )}
+          <button className="icon-btn" onClick={onMenu} aria-label="Kembali ke menu" title="Menu">
+            🏠
           </button>
-        )}
+        </div>
       </div>
 
       <div className="list">
