@@ -3,9 +3,9 @@ const KEY = "splitbill.badges.v1";
 
 export const BADGES = [
   { id: "first_play", icon: "🧾", title: "Struk Pertama", desc: "Selesaikan permainan pertamamu" },
-  { id: "perfect_int", icon: "🛡️", title: "Integritas Penuh", desc: "Capai nilai Integritas 100" },
+  { id: "perfect_int", icon: "🛡️", title: "Etika Penuh", desc: "Capai nilai Etika 100" },
   { id: "perfect_rel", icon: "🤝", title: "Sahabat Sejati", desc: "Capai nilai Relasi 100" },
-  { id: "balanced", icon: "⚖️", title: "Seimbang", desc: "Bertahan dengan Integritas & Relasi ≥ 80" },
+  { id: "balanced", icon: "⚖️", title: "Seimbang", desc: "Bertahan dengan Etika & Relasi ≥ 80" },
   { id: "survivor", icon: "💪", title: "Tahan Banting", desc: "Ambil minimal 15 keputusan dalam satu sesi" },
   { id: "clutch", icon: "😅", title: "Selamat Tipis", desc: "Bertahan dengan salah satu nilai ≤ 20" },
   { id: "hard_win", icon: "🔥", title: "Penakluk Sulit", desc: "Bertahan sampai akhir di Mode Sulit" },

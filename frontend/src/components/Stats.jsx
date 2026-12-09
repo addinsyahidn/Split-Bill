@@ -19,7 +19,7 @@ export default function Stats({ onClose }) {
     ? [
         ["Pemain selesai", stats.total],
         ["Berakhir kalah", stats.lost],
-        ["Rata-rata Integritas", stats.avg_integrity ?? "-"],
+        ["Rata-rata Etika", stats.avg_integrity ?? "-"],
         ["Rata-rata Relasi", stats.avg_relation ?? "-"],
         ["Rata-rata keputusan", stats.avg_decisions ?? "-"],
         ["Pengisi umpan balik", stats.feedback_count],

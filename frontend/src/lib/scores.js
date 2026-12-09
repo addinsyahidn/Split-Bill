@@ -8,7 +8,7 @@ export const MAX_SCORES = 10;
 export const MAX_RECEIPTS = 15;
 export const DEFAULT_NAME = "Pemain";
 
-// Skor = (Integritas + Relasi + 5 x keputusan) x bonus mode. Jika kalah, skor dibagi dua.
+// Skor = (Etika + Relasi + 5 x keputusan) x bonus mode. Jika kalah, skor dibagi dua.
 export function calcScore({ integrity, relation, decisions, lost, mode = "normal" }) {
   const { mult } = getMode(mode);
   const base = Math.round((integrity + relation + decisions * 5) * mult);

@@ -50,7 +50,7 @@ export function Scoreboard({ integrity, relation, decisions, last }) {
   return (
     <aside className="scoreboard">
       <h3>Papan Skor</h3>
-      <ChalkBar label="Integritas" value={integrity} cls="int" />
+      <ChalkBar label="Etika" value={integrity} cls="int" />
       <ChalkBar label="Relasi" value={relation} cls="rel" />
       <p className="board-note">Keputusan: {decisions}</p>
       {last && (
@@ -58,7 +58,7 @@ export function Scoreboard({ integrity, relation, decisions, last }) {
           <b>{last.title}</b>
           <p>{last.choice.feedback}</p>
           <p>
-            Integritas {sign(last.choice.integrity)} · Relasi {sign(last.choice.relation)}
+            Etika {sign(last.choice.integrity)} · Relasi {sign(last.choice.relation)}
           </p>
         </div>
       )}

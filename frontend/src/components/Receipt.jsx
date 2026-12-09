@@ -7,7 +7,7 @@ const sign = (n) => (n >= 0 ? "+" : "") + n;
 function reflectIntegrity(v) {
   if (v >= 70) return "Kamu cukup konsisten menjaga kejujuran, bahkan saat itu tidak mudah.";
   if (v >= 40) return "Ada keputusan yang kamu ambil demi kepraktisan. Coba renungkan lagi apa dampaknya.";
-  return "Banyak kompromi etika. Hal kecil yang dianggap wajar bisa mengikis integritasmu.";
+  return "Banyak kompromi etika. Hal kecil yang dianggap wajar bisa mengikis etikamu.";
 }
 
 function reflectRelation(v) {
@@ -18,10 +18,10 @@ function reflectRelation(v) {
 
 function reflectLoss(lost) {
   if (lost.integrity && lost.relation) {
-    return "Integritas dan relasimu sama-sama habis. Kamu kehilangan kepercayaan dari dirimu sendiri dan dari orang di sekitarmu.";
+    return "Etika dan relasimu sama-sama habis. Kamu kehilangan kepercayaan dari dirimu sendiri dan dari orang di sekitarmu.";
   }
   if (lost.integrity) {
-    return "Integritasmu habis. Terlalu banyak jalan pintas membuatmu sulit dipercaya, bahkan oleh dirimu sendiri.";
+    return "Nilai etikamu habis. Terlalu banyak jalan pintas membuatmu sulit dipercaya, bahkan oleh dirimu sendiri.";
   }
   return "Relasimu habis. Kamu jadi anti sosial: teman-temanmu menjauh karena perasaan mereka terlalu sering diabaikan.";
 }
@@ -106,7 +106,7 @@ export default function Receipt({
         <p>--------------------------</p>
         <p className="center small">Total keputusan: {history.length}</p>
         {hidden > 0 && <p className="note">+ {hidden} keputusan sebelumnya</p>}
-        <div className="row head"><span>Kasus</span><span>Int / Rel</span></div>
+        <div className="row head"><span>Kasus</span><span>Etika / Relasi</span></div>
         {shownHistory.map((h, i) => (
           <div key={i} className="case">
             <div className="row">
@@ -117,7 +117,7 @@ export default function Receipt({
           </div>
         ))}
         <p>--------------------------</p>
-        <div className="row"><b>Integritas</b><b>{integrity}</b></div>
+        <div className="row"><b>Etika</b><b>{integrity}</b></div>
         <div className="row"><b>Relasi</b><b>{relation}</b></div>
         {result && (
           <>

@@ -181,7 +181,7 @@ function HowTo({ onBack }) {
           <li>
             Setiap pilihan mengubah dua nilai:
             <div className="howto-pills">
-              <span className="pill int">Integritas = kejujuran</span>
+              <span className="pill int">Etika = kejujuran &amp; tanggung jawab</span>
               <span className="pill rel">Relasi = hubungan</span>
             </div>
           </li>
@@ -193,7 +193,7 @@ function HowTo({ onBack }) {
         </ol>
         <div className="formula">
           <b>Rumus skor</b>
-          <p>(Integritas + Relasi + 5 × keputusan) × bonus mode</p>
+          <p>(Etika + Relasi + 5 × keputusan) × bonus mode</p>
           <small>Mode Sulit bonus 1.25×. Kalah = skor dibagi dua.</small>
         </div>
         <button className="primary" onClick={onBack}>Mengerti</button>
@@ -235,7 +235,7 @@ function TopScore({ scores, onClear, onBack }) {
                         {m && <span className="mode-tag">{m.icon} {m.label}</span>}
                       </b>
                       <small>
-                        Int {e.integrity} · Rel {e.relation} · {e.decisions} keputusan
+                        Etika {e.integrity} · Relasi {e.relation} · {e.decisions} keputusan
                         {e.lost ? " · kalah" : ""}
                       </small>
                       <small>{fmtDate(e.date)}</small>
@@ -332,7 +332,7 @@ function HistoryPage({ receipts, onClear, onBack }) {
                           </span>
                         </b>
                         <small>
-                          {m.icon} {m.label} · Int {r.integrity} · Rel {r.relation} · {r.decisions} keputusan
+                          {m.icon} {m.label} · Etika {r.integrity} · Relasi {r.relation} · {r.decisions} keputusan
                         </small>
                         <small>{fmtDate(r.date)}</small>
                       </div>
@@ -341,7 +341,7 @@ function HistoryPage({ receipts, onClear, onBack }) {
 
                     {isOpen && (
                       <div className="hist-body">
-                        <div className="row head"><span>Kasus</span><span>Int / Rel</span></div>
+                        <div className="row head"><span>Kasus</span><span>Etika / Relasi</span></div>
                         {(r.history || []).map((h, i) => (
                           <div key={i} className="case">
                             <div className="row">
@@ -452,7 +452,7 @@ function AboutPage({ onBack }) {
         <div className="about-box">
           <b>🎯 Tujuan Simulasi</b>
           <p>
-            Melatih pengambilan keputusan yang seimbang antara menjaga <b>Integritas</b> (kejujuran)
+            Melatih pengambilan keputusan yang seimbang antara menjaga <b>Etika</b> (kejujuran &amp; tanggung jawab)
             dan merawat <b>Relasi</b> (hubungan sosial).
           </p>
         </div>
