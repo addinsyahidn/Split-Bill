@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import "./App.css";
 import { loadContent } from "./lib/content";
 import { fillEvents } from "./data/generator";
+import { isComplete } from "./data/scenarios";
 import { newId, dbEnabled, savePlay, saveFeedback } from "./lib/api";
 import ChatList from "./components/ChatList";
 import Chat from "./components/Chat";
@@ -203,7 +204,11 @@ function Game({
   );
 
   const reachedMax = Boolean(modeCfg.maxDecisions && history.length >= modeCfg.maxDecisions);
-  const isFinished = Boolean(lost) || reachedMax;
+  // Semua cerita sudah dimainkan sampai selesai
+  const allStoriesDone =
+    game.generated.length >= templates.length &&
+    game.generated.every((s) => isComplete(s, done));
+  const isFinished = Boolean(lost) || reachedMax || allStoriesDone;
 
   function handleChoose(scene, choice) {
     const ni = clamp(integrity + choice.integrity);
