@@ -6,11 +6,32 @@ import Avatar from "./Avatar";
 const BEFORE_DAY = -1; // obrolan lama: Jumat sebelum hari pertama
 const BEFORE_AT = 20 * 60 + 10; // 20.10
 const STEP = 2; // jarak menit antar gelembung
+const SKIP = 150; // lompatan menit setelah penanda waktu ("Seminggu kemudian")
+
+// Jam untuk gelembung ke-i: tiap penanda waktu sebelumnya menggeser jam (tetap di 07.00-22.59)
+function stamp(items, i, at) {
+  let jumps = 0;
+  for (let j = 0; j <= i; j++) if (items[j]?.system) jumps++;
+  let t = at + i * STEP + jumps * SKIP;
+  while (t >= 23 * 60) t -= 15 * 60;
+  return clock(t);
+}
 
 function senderColor(name) {
   let h = 0;
   for (const c of name) h = (h * 31 + c.charCodeAt(0)) % 360;
   return `hsl(${h} 55% 38%)`;
+}
+
+// Penjelas kondisi pemain, supaya jelas pilihan mana yang jujur dan mana yang bohong
+function Situasi({ text }) {
+  if (!text) return null;
+  return (
+    <div className="situasi">
+      <b>📌 Situasimu</b>
+      {text}
+    </div>
+  );
 }
 
 function Bubble({ m, isGroup, time }) {
@@ -64,7 +85,8 @@ export default function Chat({ contact, scenes, done, flags, seen, onSeen, onCho
   const path = active ? [...active.base, ...live] : [];
   const items = active ? buildItems(active.scene, path, flags) : [];
   const total = items.length;
-  const typing = Boolean(active) && shown < total;
+  const nextIsMarker = Boolean(items[shown]?.system); // penanda waktu muncul tanpa animasi mengetik
+  const typing = Boolean(active) && shown < total && !nextIsMarker;
   const choices = active && shown >= total ? currentChoices(active.scene, path) : [];
 
   // Catat berapa pesan yang sudah terlihat, supaya tidak mengetik ulang saat chat dibuka lagi
@@ -75,9 +97,9 @@ export default function Chat({ contact, scenes, done, flags, seen, onSeen, onCho
   // Pesan muncul satu per satu
   useEffect(() => {
     if (!active || shown >= total) return;
-    const t = setTimeout(() => setShown((s) => s + 1), 1200);
+    const t = setTimeout(() => setShown((s) => s + 1), nextIsMarker ? 700 : 1200);
     return () => clearTimeout(t);
-  }, [active, shown, total]);
+  }, [active, shown, total, nextIsMarker]);
 
   // Auto-scroll
   useEffect(() => {
@@ -129,9 +151,13 @@ export default function Chat({ contact, scenes, done, flags, seen, onSeen, onCho
             {(idx === 0 || dayLong(doneList[idx - 1].scene.day) !== dayLong(scene.day)) && (
               <div className="sys">{dayLong(scene.day)}</div>
             )}
-            {buildItems(scene, p, flags).map((m, i) => (
-              <Bubble key={i} m={m} isGroup={isGroup} time={clock(scene.at + i * STEP)} />
-            ))}
+            <Situasi text={scene.context} />
+            {(() => {
+              const list = buildItems(scene, p, flags);
+              return list.map((m, i) => (
+                <Bubble key={i} m={m} isGroup={isGroup} time={stamp(list, i, scene.at)} />
+              ));
+            })()}
           </div>
         ))}
 
@@ -139,12 +165,13 @@ export default function Chat({ contact, scenes, done, flags, seen, onSeen, onCho
         {active && (
           <div>
             {activeNeedsPill && <div className="sys">{dayLong(active.scene.day)}</div>}
+            <Situasi text={active.scene.context} />
             {items.slice(0, shown).map((m, i) => (
               <Bubble
                 key={i}
                 m={m}
                 isGroup={isGroup}
-                time={clock(active.scene.at + i * STEP)}
+                time={stamp(items, i, active.scene.at)}
               />
             ))}
           </div>

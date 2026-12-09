@@ -93,6 +93,8 @@ button { font: inherit; cursor: pointer; }
 .head-text small { display: block; font-size: 11.5px; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .messages { flex: 1; overflow-y: auto; padding: 10px; background: var(--bg) var(--doodle); display: flex; flex-direction: column; }
 .messages > div { display: flex; flex-direction: column; }
+.situasi { align-self: center; max-width: 90%; margin: 6px 0 8px; padding: 7px 11px; border-radius: 8px; background: #fff3c4; color: #5c4a00; font-size: 12px; line-height: 1.4; text-align: center; box-shadow: 0 1px 1px rgba(0,0,0,.08); }
+.situasi b { display: block; font-size: 11px; letter-spacing: .3px; margin-bottom: 2px; }
 .sys { align-self: center; background: #e1f2fb; color: #54656f; font-size: 11.5px; padding: 4px 10px; border-radius: 8px; margin: 8px 0; box-shadow: 0 1px 1px rgba(0,0,0,.08); }
 .bubble { max-width: 82%; padding: 6px 9px 4px; margin: 2px 0; border-radius: 8px; font-size: 14px; line-height: 1.35; box-shadow: 0 1px 1px rgba(0,0,0,.12); animation: pop .18s ease-out; overflow-wrap: anywhere; }
 .bubble.them { align-self: flex-start; background: #fff; border-top-left-radius: 0; }
@@ -365,6 +367,7 @@ button { font: inherit; cursor: pointer; }
 :root[data-theme="dark"] .bubble.them { background: #202c33; color: #e9edef; }
 :root[data-theme="dark"] .bubble.me { color: #e9edef; }
 :root[data-theme="dark"] .sys { background: #182229; color: #8696a0; }
+:root[data-theme="dark"] .situasi { background: #2a2414; color: #ffe08a; }
 :root[data-theme="dark"] .choices { background: #111b21; }
 :root[data-theme="dark"] .choices button { background: #202c33; color: #e9edef; border-color: #2f3b43; }
 :root[data-theme="dark"] .choices button:hover { background: #005c4b; }
