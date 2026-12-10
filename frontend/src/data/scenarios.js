@@ -1,5 +1,4 @@
 // Fungsi pembantu untuk menyusun gelembung chat dari sebuah kejadian.
-// Isi cerita (kontak & skenario) ada di database; cadangannya di content.json.
 
 // ===== Aturan pesan =====
 //   if: "flag"     -> pesan hanya muncul jika flag ada
