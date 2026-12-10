@@ -13,11 +13,9 @@ const fmtDate = (t) =>
 
 // Daftar anggota Kelompok 12 (silakan ganti dengan nama anggota asli)
 const TEAM_MEMBERS = [
-  "Anggota 1",
-  "Anggota 2",
-  "Anggota 3",
-  "Anggota 4",
-  "Anggota 5",
+  "Naufal",
+  "Addin",
+  "Oryza"
 ];
 
 // Layar menu sebelum permainan dimulai (tampil di dalam bingkai HP).
