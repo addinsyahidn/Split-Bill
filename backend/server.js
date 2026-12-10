@@ -25,21 +25,6 @@ const isInt = (n, min, max) => Number.isInteger(n) && n >= min && n <= max;
 
 app.get("/", (_req, res) => res.json({ ok: true, service: "split-bill-backend" }));
 
-// Isi cerita: kontak + templat skenario (dari tabel contacts & templates)
-app.get("/api/content", async (_req, res) => {
-  try {
-    const [c, t] = await Promise.all([
-      pool.query("select data from contacts order by position"),
-      pool.query("select data from templates where active order by position"),
-    ]);
-    res.set("Cache-Control", "public, max-age=60");
-    res.json({ contacts: c.rows.map((r) => r.data), templates: t.rows.map((r) => r.data) });
-  } catch (err) {
-    console.error(err.message);
-    res.status(500).json({ ok: false, error: "Gagal memuat" });
-  }
-});
-
 // Simpan satu permainan
 app.post("/api/plays", async (req, res) => {
   const { id, decisions, integrity, relation, outcome, history } = req.body || {};
