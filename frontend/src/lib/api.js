@@ -45,8 +45,3 @@ export async function saveFeedback(feedback) {
 export async function fetchStats() {
   return request("/api/stats");
 }
-
-// Cerita: batas 4 detik, lewat dari itu game memakai cerita cadangan.
-export async function fetchContent() {
-  return request("/api/content", undefined, 4000);
-}
