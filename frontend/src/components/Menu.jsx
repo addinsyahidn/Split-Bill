@@ -11,7 +11,6 @@ const sign = (n) => (n >= 0 ? "+" : "") + n;
 const fmtDate = (t) =>
   new Date(t).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" });
 
-// Daftar anggota Kelompok 12 (silakan ganti dengan nama anggota asli)
 const TEAM_MEMBERS = [
   "Naufal",
   "Addin",
@@ -442,9 +441,6 @@ function AboutPage({ onBack }) {
               <li key={i}>{member}</li>
             ))}
           </ul>
-          <small className="muted">
-            Daftar nama anggota bisa diubah di <code>TEAM_MEMBERS</code> pada file <code>Menu.jsx</code>.
-          </small>
         </div>
 
         <div className="about-box">
