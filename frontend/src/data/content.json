@@ -521,6 +521,10 @@
       "chat": "raka",
       "title": "Titip Absen",
       "tema": "Titip absen",
+      "jam": [
+        450,
+        480
+      ],
       "ctx": "Kuliah Algoritma & Pemrograman jam 8 pagi di ruang D103. Absennya tanda tangan di kertas yang diedarkan, dan Raka masih di kosnya, baru bangun.",
       "msgs": [
         "Lek, kau udah di D103?",
@@ -1173,6 +1177,10 @@
       "chat": "fajar",
       "title": "Akun WA Dibajak",
       "tema": "Penipuan online",
+      "jam": [
+        660,
+        720
+      ],
       "ctx": "Biasanya Fajar chat pakai bahasa Medan, dan setahumu jam segini dia lagi kuliah. Gaya pesan-pesan ini beda kali dari biasanya.",
       "msgs": [
         "Selamat siang, maaf mengganggu",
@@ -1378,6 +1386,10 @@
       "chat": "laras",
       "title": "Copas Kode",
       "tema": "Kecurangan akademik",
+      "jam": [
+        900,
+        1140
+      ],
       "ctx": "Tugas Algoritma & Pemrograman kau kerjakan sendiri sampai begadang. Laras belum mulai sama sekali, padahal deadline-nya jam 23.59 nanti.",
       "msgs": [
         "Lek, tugas Algoritma kau udah siap?",
@@ -1808,7 +1820,7 @@
       "ctx": "Di rekap nilai praktikum Basis Data, nilai laporanmu tertulis 85. Padahal nilai yang kau terima di lembar koreksi cuma 70.",
       "msgs": [
         "Dek, rekap nilai praktikum Basis Data udah kakak upload di grup ya",
-        "Tolong dicek masing-masing. Kalau ada yang salah input, kabari kakak sebelum Jumat, soalnya mau dikirim ke dosen"
+        "Tolong dicek masing-masing. Kalau ada yang salah input, kabari kakak hari ini ya, soalnya besok mau dikirim ke dosen"
       ],
       "choices": [
         [
@@ -1858,7 +1870,7 @@
           ],
           {
             "m": [
-              "~Jumat sore",
+              "~Besok sore",
               "Dek, kakak mau konfirmasi",
               "Tadi Salsa lapor nilainya ketukar sama punyamu. Harusnya punyamu 70, punya dia 85",
               "Kau udah cek kemarin kan? Kok gak bilang?"
@@ -1931,10 +1943,10 @@
       "chat": "andre",
       "title": "Titip Absen Lab",
       "tema": "Titip absen",
-      "ctx": "Kau tau Ucok gak datang praktikum Jarkom hari Selasa. Dia pigi nonton konser.",
+      "ctx": "Kau tau Ucok gak datang praktikum Jarkom minggu lalu. Dia pigi nonton konser.",
       "msgs": [
         "Dek, abang mau nanya",
-        "Tadi Ucok chat abang, katanya dia datang praktikum Selasa tapi lupa tanda tangan absen",
+        "Tadi Ucok chat abang, katanya dia datang praktikum minggu lalu tapi lupa tanda tangan absen",
         "Kau satu meja sama dia kan? Betul dia datang?"
       ],
       "choices": [
@@ -1950,7 +1962,7 @@
             "m": [
               "~Dua hari kemudian",
               "Dek, abang tengok story Instagram Ucok",
-              "Hari Selasa itu dia di konser, jamnya sama dengan praktikum",
+              "Minggu lalu itu dia di konser, jamnya sama dengan praktikum",
               "Kenapa kau bilang dia datang?"
             ],
             "c": [
@@ -1976,7 +1988,7 @@
           }
         ],
         [
-          "Gak bang, dia gak datang Selasa",
+          "Gak bang, dia gak datang minggu lalu",
           15,
           -5,
           "Jujur kepada ASLAB itu benar, walau temanmu mungkin kesal.",
@@ -2176,6 +2188,10 @@
       "chat": "dosen",
       "title": "Data Terlalu Sempurna",
       "tema": "Kecurangan akademik",
+      "jam": [
+        900,
+        1080
+      ],
       "ctx": "Di laporan kerja praktik, hasil pengujian aplikasi kau isi sendiri biar rapi, karena kau gak sempat menguji ke pengguna.",
       "msgs": [
         "Selamat sore.",
@@ -2294,6 +2310,10 @@
       "chat": "ratna",
       "title": "Surat Sakit",
       "tema": "Titip absen",
+      "jam": [
+        480,
+        660
+      ],
       "ctx": "Kehadiranmu di kuliah Struktur Data tinggal 70%, syarat ikut UAS 75%. Kau sering bolos karena keasikan main game, bukan karena sakit.",
       "msgs": [
         "Selamat pagi.",
@@ -2307,11 +2327,11 @@
           5,
           "Berbohong kepada dosen PA merusak kepercayaan orang yang seharusnya membantumu.",
           [
-            "Baik, kirimkan suratnya paling lambat Jumat."
+            "Baik, kirimkan suratnya paling lambat lusa."
           ],
           {
             "m": [
-              "~Kamis malam",
+              "~Dua hari kemudian",
               "Bagaimana, suratnya sudah ada?",
               "Bagian akademik meminta surat asli dengan cap klinik, dan akan dicek langsung ke kliniknya."
             ],
@@ -2412,6 +2432,10 @@
       "chat": "hendra",
       "title": "Voice Note AI",
       "tema": "Hoaks",
+      "jam": [
+        660,
+        720
+      ],
       "ctx": "Kemarin Joel bikin voice note pakai AI yang suaranya mirip Pak Hendra, isinya 'kuis Jarkom dibatalkan'. Kau ada di sampingnya waktu itu, ikut ketawa, dan meneruskannya ke grup kelas.",
       "msgs": [
         "Selamat siang.",
