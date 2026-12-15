@@ -7,6 +7,13 @@ import { isComplete } from "./scenarios";
 //   "teks"        -> pesan dari kontak (chat pribadi)
 //   "@Nama teks"  -> pesan dari anggota grup bernama Nama ("@a"/"@b" = anggota acak, untuk data lama)
 //   "~teks"       -> penanda waktu di tengah chat, mis. "~Seminggu kemudian"
+//
+// Jam muncul pesan: kejadian genap muncul di slot pagi (07.30-12.00), kejadian ganjil di slot sore
+// (15.00-19.00). Cerita yang isinya terikat waktu (salam "Selamat pagi", "jam 8 pagi", dst.) boleh
+// memberi field `jam: [dari, sampai]` (menit sejak 00.00). Cerita seperti itu diprioritaskan ke slot
+// yang jamnya cocok, dan jam munculnya dibatasi ke jendela tersebut.
+const SLOT_PAGI = [450, 720];
+const SLOT_SORE = [900, 1140];
 
 // Cadangan untuk data lama yang masih memakai placeholder {x}, {mk}, {nom}
 const NAMES = ["Ucok", "Rini", "Joel", "Dimas", "Hana", "Gilang"];
@@ -40,9 +47,23 @@ export function makeEvent({ eventNo, busy, contacts, templates, flags, scenes })
   const byId = Object.fromEntries(contacts.map((c) => [c.id, c]));
   const used = new Set(scenes.map((s) => s.key || s.title));
 
+  const slot = eventNo % 2 === 0 ? SLOT_PAGI : SLOT_SORE;
+  const cocok = (t) => !t.jam || (t.jam[0] <= slot[1] && t.jam[1] >= slot[0]);
+  const sisa = shuffle(templates.filter((t) => !used.has(t.key)));
+  // Cerita yang jamnya cocok dengan slot dicoba dulu; yang tidak cocok hanya jadi cadangan
+  // Kalau cerita yang HANYA cocok di slot ini sudah sebanyak slot yang tersisa, wajib dipilih sekarang
+  // (supaya di akhir permainan tidak ada cerita khusus pagi yang terpaksa muncul sore, dan sebaliknya)
+  const lain = eventNo % 2 === 0 ? SLOT_SORE : SLOT_PAGI;
+  const cocokLain = (t) => !t.jam || (t.jam[0] <= lain[1] && t.jam[1] >= lain[0]);
+  const wajib = sisa.filter((t) => cocok(t) && !cocokLain(t));
+  const genting = wajib.length >= Math.ceil(sisa.length / 2);
+  const kandidat = genting
+    ? [...wajib, ...sisa.filter((t) => !wajib.includes(t))]
+    : [...sisa.filter(cocok), ...sisa.filter((t) => !cocok(t))];
+
   let tpl = null;
   let contact = null;
-  for (const t of shuffle(templates.filter((t) => !used.has(t.key)))) {
+  for (const t of kandidat) {
     const ids = t.chat
       ? byId[t.chat] && !busy.includes(t.chat) ? [t.chat] : []
       : contacts.filter((c) => c.role === t.who && !busy.includes(c.id)).map((c) => c.id);
@@ -72,6 +93,11 @@ export function makeEvent({ eventNo, busy, contacts, templates, flags, scenes })
     const from = !who ? a : who[1] === "a" || who[1] === "b" ? vars[who[1]] : who[1];
     return { from, text };
   };
+
+  // Jam muncul pesan: irisan slot dengan jendela cerita (kalau ada), kalau tidak ada irisan pakai slot
+  const dari = Math.max(slot[0], tpl.jam ? tpl.jam[0] : slot[0]);
+  const sampai = Math.min(slot[1], tpl.jam ? tpl.jam[1] : slot[1]);
+  const at = dari <= sampai ? rand(dari, sampai) : rand(slot[0], slot[1]);
 
   // Makin lama, penalti makin berat (maksimal +60%)
   const k = 1 + Math.min(0.6, Math.floor(eventNo / 4) * 0.1);
@@ -103,7 +129,7 @@ export function makeEvent({ eventNo, busy, contacts, templates, flags, scenes })
       chat: contact.id,
       title: tpl.title,
       day: Math.floor(eventNo / 2), // 2 kejadian per hari kuliah
-      at: eventNo % 2 === 0 ? rand(450, 720) : rand(900, 1140), // menit sejak 00.00
+      at, // menit sejak 00.00
       // Penjelas kondisi pemain, ditampilkan sebagai catatan di awal kejadian
       context: tpl.ctx ? fill(tpl.ctx) : "",
       messages: [...(recall ? [recall.text] : []), ...tpl.msgs].map(toMsg),
