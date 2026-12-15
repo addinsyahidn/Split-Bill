@@ -18,7 +18,7 @@
         },
         {
           "me": true,
-          "text": "Iya, jam 8 di lab IKLC"
+          "text": "Iya, jam 8 di D103"
         },
         {
           "text": "Bah, pagi kali. Pasti ngantuk aku 😩"
@@ -75,7 +75,7 @@
     {
       "id": "dewi",
       "role": "senior",
-      "name": "Kak Dewi (ASLAB IKLC)",
+      "name": "Kak Sari (ASLAB IKLC)",
       "type": "private",
       "avatar": {
         "bg": "#fcd34d",
@@ -86,7 +86,7 @@
       },
       "before": [
         {
-          "text": "Siang dek, ini Kak Dewi ASLAB IKLC ya. Jadwal praktikum Basis Data udah kakak share di grup."
+          "text": "Siang dek, ini Kak Sari ASLAB IKLC ya. Jadwal praktikum Basis Data udah kakak share di grup."
         },
         {
           "me": true,
@@ -215,7 +215,7 @@
       "before": [
         {
           "from": "Komting",
-          "text": "Pengumuman klen: kuliah Jumat jam 8 pagi di ruang 204 ya 📢"
+          "text": "Pengumuman klen: kuliah Jumat jam 8 pagi di ruang D104 ya 📢"
         },
         {
           "from": "Komting",
@@ -469,7 +469,7 @@
     {
       "id": "andre",
       "role": "senior",
-      "name": "Bang Andre (ASLAB IKLC)",
+      "name": "Bang Reza (ASLAB IKLC)",
       "type": "private",
       "avatar": {
         "bg": "#a7f3d0",
@@ -521,9 +521,9 @@
       "chat": "raka",
       "title": "Titip Absen",
       "tema": "Titip absen",
-      "ctx": "Kuliah Algoritma & Pemrograman jam 8 pagi. Absennya tanda tangan di kertas yang diedarkan, dan Raka masih di kosnya, baru bangun.",
+      "ctx": "Kuliah Algoritma & Pemrograman jam 8 pagi di ruang D103. Absennya tanda tangan di kertas yang diedarkan, dan Raka masih di kosnya, baru bangun.",
       "msgs": [
-        "Lek, kau udah di kelas?",
+        "Lek, kau udah di D103?",
         "Aku baru bangun bah, kesiangan 😭",
         "Tolong tanda tangankan absenku ya, sekali ini aja. Bapak itu gak pernah ngecek tanda tangan"
       ],
@@ -899,7 +899,7 @@
                 5,
                 "Berhenti di tengah jalan dan memperbaiki tetap lebih baik.",
                 [
-                  "Rugi 350 ribu, tapi iya lah. Jumpa di lab IKLC ya"
+                  "Rugi 350 ribu, tapi iya lah. Jumpa di perpustakaan ya"
                 ]
               ],
               [
@@ -943,7 +943,7 @@
           }
         ],
         [
-          "Gak usah joki, kita kerjakan sama-sama di lab IKLC",
+          "Gak usah joki, kita kerjakan sama-sama di perpustakaan",
           15,
           10,
           "Mengajak belajar bersama menyelesaikan masalah tanpa curang.",
@@ -952,7 +952,7 @@
           ],
           {
             "m": [
-              "~Di lab IKLC",
+              "~Di perpustakaan",
               "Lek, aku masih gak ngerti relasi one-to-many itu",
               "Udah tiga video kutengok, makin pening"
             ],
@@ -1397,12 +1397,12 @@
             "m": [
               "~Seminggu kemudian",
               "Lek 😰",
-              "Kak Dewi ngecek pakai aplikasi pendeteksi kemiripan kode",
+              "Kak Sari ngecek pakai aplikasi pendeteksi kemiripan kode",
               "Kode kita mirip 92%. Kita berdua disuruh menghadap"
             ],
             "c": [
               [
-                "Kita jujur ke Kak Dewi, aku yang ngasih kodenya",
+                "Kita jujur ke Kak Sari, aku yang ngasih kodenya",
                 15,
                 0,
                 "Mengakui peranmu dengan jujur adalah bentuk tanggung jawab.",
@@ -1421,13 +1421,13 @@
                 {
                   "m": [
                     "~Setelah menghadap",
-                    "Lek, Kak Dewi gak percaya",
+                    "Lek, Kak Sari gak percaya",
                     "Katanya sampai salah ketiknya pun sama 😭",
                     "Nilai kita berdua dinolkan"
                   ],
                   "c": [
                     [
-                      "Kita minta maaf ke Kak Dewi, terus minta kesempatan ngerjakan ulang",
+                      "Kita minta maaf ke Kak Sari, terus minta kesempatan ngerjakan ulang",
                       10,
                       0,
                       "Meminta maaf dan berusaha memperbaiki lebih baik daripada terus mengelak.",
@@ -1525,15 +1525,15 @@
       ]
     },
     {
-      "key": "Celah SIAKAD",
+      "key": "Celah SATU USU",
       "who": "friend",
       "chat": "yoga",
-      "title": "Celah SIAKAD",
+      "title": "Celah SATU USU",
       "tema": "Privasi & keamanan data",
-      "ctx": "Yoga nemu kalau angka NIM di alamat URL SIAKAD diganti, KHS mahasiswa lain bisa terbuka. Belum ada yang melaporkan celah ini.",
+      "ctx": "Yoga nemu kalau angka NIM di alamat URL SATU USU diganti, KHS mahasiswa lain bisa terbuka. Belum ada yang melaporkan celah ini.",
       "msgs": [
         "Lek, kau di kos?",
-        "Aku nemu celah di SIAKAD bah 😳",
+        "Aku nemu celah di SATU USU bah 😳",
         "Kalau NIM di URL diganti, KHS orang lain kebuka. Nilai, IPK, alamat, semua",
         "Kita tengok nilai si Gilang yok, katanya dia cumlaude 😂"
       ],
@@ -2322,7 +2322,7 @@
                 0,
                 "Mengaku sebelum memalsukan dokumen menyelamatkanmu dari masalah yang jauh lebih besar.",
                 [
-                  "Terima kasih sudah jujur. Itu lebih baik daripada membuat surat palsu. Kita cari jalan keluarnya, ya."
+                  "Terima kasih atas kejujuranmu. Itu lebih baik daripada membuat surat palsu. Kita cari penyelesaiannya."
                 ]
               ],
               [
@@ -2343,21 +2343,21 @@
           5,
           "Jujur atas kelalaian adalah langkah pertama untuk memperbaikinya.",
           [
-            "Terima kasih sudah jujur. Itu tidak mudah."
+            "Terima kasih atas kejujuranmu."
           ],
           {
             "m": [
-              "Saya bisa bantu ajukan tugas pengganti ke dosen Struktur Data,",
-              "tapi kamu harus hadir penuh sampai akhir semester. Bisa?"
+              "Saya akan menghubungi dosen Struktur Data terkait tugas pengganti,",
+              "dengan syarat kamu hadir penuh sampai akhir semester. Sanggup?"
             ],
             "c": [
               [
-                "Bisa Bu, saya janji hadir penuh",
+                "Sanggup Bu, saya berjanji hadir penuh",
                 5,
                 10,
                 "Berkomitmen memperbaiki diri menunjukkan kedewasaan.",
                 [
-                  "Baik, saya pegang janjimu. Semangat ya."
+                  "Baik, saya pegang janjimu."
                 ]
               ],
               [
@@ -2373,7 +2373,7 @@
           }
         ],
         [
-          "Kan cuma kurang sedikit Bu, masa tidak bisa ikut UAS",
+          "Bu, kekurangannya hanya sedikit. Apakah tidak ada kelonggaran untuk ikut UAS?",
           -5,
           -10,
           "Meremehkan aturan membuat dosen merasa tidak dihargai.",
@@ -2389,7 +2389,7 @@
                 5,
                 "Akhirnya kamu jujur, dan itu memudahkan dosen membantumu.",
                 [
-                  "Terima kasih sudah jujur. Kita cari jalan keluarnya bersama."
+                  "Terima kasih atas kejujuranmu. Kita cari penyelesaiannya bersama."
                 ]
               ],
               [
@@ -2425,7 +2425,7 @@
           -10,
           "Jujur sebagai saksi dan mengakui peranmu itu benar, walau terasa berat.",
           [
-            "Terima kasih sudah jujur."
+            "Terima kasih atas kejujuranmu."
           ],
           {
             "m": [
@@ -2479,19 +2479,19 @@
                 ]
               ],
               [
-                "Joel bohong Pak",
+                "Joel berbohong, Pak",
                 -20,
                 -10,
                 "Menuduh orang lain berbohong untuk menutupi kebohonganmu memperparah keadaan.",
                 [
-                  "Ada videonya di HP Joel. Kita bicarakan ini dengan prodi."
+                  "Ada rekaman videonya di ponsel Joel. Kita bicarakan ini dengan program studi."
                 ]
               ]
             ]
           }
         ],
         [
-          "Itu kan cuma bercanda Pak",
+          "Itu hanya bercanda, Pak",
           -10,
           -10,
           "Bercanda yang menyesatkan banyak orang tetap menimbulkan kerugian.",
@@ -2522,12 +2522,6 @@
             ]
           }
         ]
-      ],
-      "ingat": [
-        {
-          "flag": "Hoaks UKT Naik|curang",
-          "text": "Sebelum itu, saya juga dengar kamu ikut menyebarkan kabar UKT naik minggu lalu."
-        }
       ]
     },
     {
