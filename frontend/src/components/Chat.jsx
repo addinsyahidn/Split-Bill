@@ -1,19 +1,20 @@
 import { useEffect, useRef, useState } from "react";
 import { buildItems, currentChoices, isComplete } from "../data/scenarios";
-import { clock, dayLong } from "../lib/dates";
+import { clock, dayLong, markerTime } from "../lib/dates";
 import Avatar from "./Avatar";
 
 const BEFORE_DAY = -1; // obrolan lama: Jumat sebelum hari pertama
 const BEFORE_AT = 20 * 60 + 10; // 20.10
 const STEP = 2; // jarak menit antar gelembung
-const SKIP = 150; // lompatan menit setelah penanda waktu ("Seminggu kemudian")
-
-// Jam untuk gelembung ke-i: tiap penanda waktu sebelumnya menggeser jam (tetap di 07.00-22.59)
+// Jam untuk gelembung ke-i. Tiap pesan +2 menit; penanda waktu ("~Malamnya", "~Besok paginya", ...)
+// memindahkan jam sesuai artinya (lihat markerTime di lib/dates.js).
 function stamp(items, i, at) {
-  let jumps = 0;
-  for (let j = 0; j <= i; j++) if (items[j]?.system) jumps++;
-  let t = at + i * STEP + jumps * SKIP;
-  while (t >= 23 * 60) t -= 15 * 60;
+  let t = at;
+  for (let j = 0; j <= i; j++) {
+    const m = items[j];
+    if (m?.system) t = markerTime(m.text, t, at);
+    else if (j > 0) t += STEP;
+  }
   return clock(t);
 }
 
