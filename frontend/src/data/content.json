@@ -159,7 +159,7 @@
       "before": [
         {
           "from": "Sinta",
-          "text": "Klen, jadwal presentasi Strukdat udah keluar, minggu depan kita"
+          "text": "We, jadwal presentasi Strukdat udah keluar, minggu depan kita"
         },
         {
           "from": "Raka",
@@ -185,7 +185,7 @@
       "before": [
         {
           "from": "Dina",
-          "text": "Klen, siap kelas kita makan Mie Aceh ya 🍜"
+          "text": "We, siap kelas kita makan Mie Aceh ya 🍜"
         },
         {
           "from": "Bima",
@@ -215,7 +215,7 @@
       "before": [
         {
           "from": "Komting",
-          "text": "Pengumuman klen: kuliah Jumat jam 8 pagi di ruang D104 ya 📢"
+          "text": "We, pengumuman: kuliah Jumat jam 8 pagi di ruang D104 ya 📢"
         },
         {
           "from": "Komting",
@@ -505,7 +505,7 @@
       "before": [
         {
           "from": "Tika",
-          "text": "Klen, repo GitHub project kita udah kubuat ya"
+          "text": "We, repo GitHub project kita udah kubuat ya"
         },
         {
           "from": "Andi",
@@ -2724,7 +2724,7 @@
       "tema": "Kecurangan akademik",
       "ctx": "Project Struktur Data kelompokmu udah siap. Dari awal Dimas gak ikut ngoding dan jarang balas chat.",
       "msgs": [
-        "@Sinta Klen, laporan project Struktur Data udah kususun",
+        "@Sinta We, laporan project Struktur Data udah kususun",
         "@Sinta Tinggal halaman anggota. Dimas dimasukkan gak?",
         "@Raka Dia dari awal gak ada nyumbang satu baris kode pun 😤",
         "@Dimas Maaf klen, aku sibuk kali kemarin kerja part time 🙏 Masukkan lah namaku, project depan aku yang paling banyak kerja"
@@ -2742,7 +2742,7 @@
           {
             "m": [
               "~Hari presentasi",
-              "@Sinta Klen, gawat",
+              "@Sinta We, gawat",
               "@Sinta Dosennya mau tanya satu-satu soal bagian masing-masing",
               "@Dimas Waduh, aku gak ngerti apa-apa soal kodenya 😰"
             ],
@@ -2769,7 +2769,7 @@
                 {
                   "m": [
                     "~Selesai presentasi",
-                    "@Raka Klen, Dimas ditanya kenapa pakai bubble sort, dia diam aja",
+                    "@Raka We, Dimas ditanya kenapa pakai bubble sort, dia diam aja",
                     "@Raka Dosennya curiga, satu kelompok disuruh jumpai dia besok"
                   ],
                   "c": [
@@ -2810,7 +2810,7 @@
           {
             "m": [
               "~Besok paginya",
-              "@Sinta Klen, slide dari Dimas udah masuk, rapi kali",
+              "@Sinta We, slide dari Dimas udah masuk, rapi kali",
               "@Raka Bah, paten juga dia rupanya 😂",
               "@Dimas Hehe, maaf ya kemarin gak bantu ngoding"
             ],
@@ -2848,7 +2848,7 @@
           ],
           {
             "m": [
-              "@Sinta Klen, jangan ribut lah",
+              "@Sinta We, jangan ribut lah",
               "@Sinta Dim, kau masih mau ikut kontribusi gak?",
               "@Dimas Mau lah, kasih aku kesempatan"
             ],
@@ -2884,7 +2884,7 @@
       "tema": "Kehidupan kampus",
       "ctx": "Tadi kau pesan Mie Aceh kepiting sama jus pokat, totalnya 120 ribu. Kawan-kawan yang lain rata-rata cuma 60 ribu, tapi Dina bagi rata.",
       "msgs": [
-        "@Dina Klen, total makan tadi 400 ribu, dibagi lima jadi 80 ribu sorang ya 🙏",
+        "@Dina We, total makan tadi 400 ribu, dibagi lima jadi 80 ribu sorang ya 🙏",
         "@Dina Transfer ke rekeningku ya",
         "@Nadia Okee, kutransfer",
         "@Bima Bentar, aku cuma pesan mie goreng sama teh manis, 45 ribu. Tapi gak papa lah, malas aku ngitung 😅"
@@ -2901,7 +2901,7 @@
           {
             "m": [
               "~Malamnya",
-              "@Sinta Klen, kuhitung ulang dari foto struk",
+              "@Sinta We, kuhitung ulang dari foto struk",
               "@Sinta Rupanya ada yang pesan 120 ribu, ada yang cuma 45 ribu, tapi bayarnya sama",
               "@Bima Pantas kurasa mahal kali 😅"
             ],
@@ -2936,7 +2936,7 @@
                 {
                   "m": [
                     "~Besoknya",
-                    "@Sinta Klen, kutanya kasirnya, struknya betul",
+                    "@Sinta We, kutanya kasirnya, struknya betul",
                     "@Sinta Jus pokat sama mie kepiting itu pesanan kau kan? 🤔"
                   ],
                   "c": [
@@ -3044,7 +3044,7 @@
       "tema": "Hoaks",
       "ctx": "Belum ada pengumuman apa pun di web atau Instagram resmi kampus soal kenaikan UKT.",
       "msgs": [
-        "@Ucok KLEN!! UKT semester depan naik 50% 😱",
+        "@Ucok WE!! UKT semester depan naik 50% 😱",
         "@Ucok 📷 Foto surat edaran rektor",
         "@Ucok Forward lah ke semua grup angkatan biar pada tau",
         "@Rini Hah serius?? Pening aku, bapakku pasti marah 😭"
@@ -3061,7 +3061,7 @@
           {
             "m": [
               "~Besok paginya",
-              "@Komting Klen, kampus udah klarifikasi di Instagram resmi",
+              "@Komting We, kampus udah klarifikasi di Instagram resmi",
               "@Komting Surat edaran UKT naik itu HOAKS, kopnya pun editan",
               "@Komting Tolong yang ikut nyebar, hapus dan luruskan di grup masing-masing ya"
             ],
@@ -3169,7 +3169,7 @@
       "tema": "Kehidupan kampus",
       "ctx": "Kau bendahara Ilkom Fest. Ada sisa dana sponsor 1,2 juta yang belum dilaporkan ke bendahara himpunan.",
       "msgs": [
-        "@Kevin Klen, Ilkom Fest selesai, lancar kali! 🎉",
+        "@Kevin We, Ilkom Fest selesai, lancar kali! 🎉",
         "@Kevin Bendahara, sisa dana kita berapa?",
         "@Andi Katanya masih ada 1,2 juta ya?",
         "@Putri Bagi aja lah buat panitia inti, kita yang capek. Gak ada yang ngecek pun"
@@ -3187,7 +3187,7 @@
           {
             "m": [
               "~Dua minggu kemudian",
-              "@Kevin Klen, ketua himpunan minta laporan pertanggungjawaban Ilkom Fest",
+              "@Kevin We, ketua himpunan minta laporan pertanggungjawaban Ilkom Fest",
               "@Kevin Ada sisa dana di laporan sponsor yang gak muncul di LPJ kita",
               "@Andi Mati kita 😰"
             ],
@@ -3301,7 +3301,7 @@
       "tema": "Penipuan online",
       "ctx": "File berakhiran .apk bisa berisi aplikasi jahat yang mencuri data, termasuk SMS kode OTP dan akses m-banking.",
       "msgs": [
-        "@Tika Klen, tadi ada kurir chat aku, katanya paketku tertahan",
+        "@Tika We, tadi ada kurir chat aku, katanya paketku tertahan",
         "@Tika Disuruh cek resi pakai file ini",
         "@Tika 📎 Lihat_Resi_Paket.apk",
         "@Rafi Eh, aku pun dapat yang sama tadi. Udah kuinstal, tapi gak kebuka apa-apa 🤔"
@@ -3318,7 +3318,7 @@
           {
             "m": [
               "~Sejam kemudian",
-              "@Rafi KLEN TOLONG 😭",
+              "@Rafi WE TOLONG 😭",
               "@Rafi Saldo m-banking-ku berkurang 2 juta, padahal gak ada transaksi",
               "@Yoga Itu aplikasi pencuri SMS OTP! Siapa yang forward ke grup angkatan tadi?"
             ],
@@ -3425,7 +3425,7 @@
       "tema": "Privasi & keamanan data",
       "ctx": "Project Basis Data butuh data contoh 200 mahasiswa. Salsa punya file data pendaftar himpunan berisi nama, NIM, nomor HP, dan alamat asli.",
       "msgs": [
-        "@Salsa Klen, project Basis Data kita butuh data dummy 200 mahasiswa",
+        "@Salsa We, project Basis Data kita butuh data dummy 200 mahasiswa",
         "@Salsa Aku ada file data pendaftar himpunan, lengkap sama nomor HP dan alamat 😁",
         "@Salsa Pakai itu aja ya, tinggal import. Repo GitHub kita kan publik, biar dosen bisa cek",
         "@Laras Wih, praktis kali"
@@ -3442,7 +3442,7 @@
           {
             "m": [
               "~Seminggu kemudian",
-              "@Mira Klen... ada anak himpunan yang nemu nomor HP-nya di repo GitHub kita 😰",
+              "@Mira We... ada anak himpunan yang nemu nomor HP-nya di repo GitHub kita 😰",
               "@Mira Dia marah, katanya ada orang asing nelpon dia sambil nyebut alamat kosnya"
             ],
             "c": [
@@ -3548,7 +3548,7 @@
       "tema": "Kecurangan akademik",
       "ctx": "Dosen menilai kontribusi tiap anggota dari riwayat commit di GitHub. Andi baru commit sekali, padahal deadline lusa.",
       "msgs": [
-        "@Tika Klen, cek GitHub, project kita udah 80% 🔥",
+        "@Tika We, cek GitHub, project kita udah 80% 🔥",
         "@Andi Waduh, commit-ku cuma satu 😅 Kemarin sibuk ngurus Ilkom Fest",
         "@Andi Bisa gak klen commit pakai akunku? Atau tanggal commit kita ubah biar kelihatan rata",
         "@Kevin Hmm, cemana ya"
@@ -3565,7 +3565,7 @@
           {
             "m": [
               "~Hari demo",
-              "@Kevin Klen, dosennya tanya ke Andi soal fitur notifikasi",
+              "@Kevin We, dosennya tanya ke Andi soal fitur notifikasi",
               "@Kevin Itu commit dari akun Andi, tapi Andi gak bisa jelaskan 😬",
               "@Tika Dosennya nanya, siapa yang sebenarnya nulis kode itu"
             ],
@@ -3586,7 +3586,7 @@
                 -10,
                 "Membiarkan temanmu terpojok atas kecurangan yang kamu bantu tidak adil.",
                 [
-                  "@Andi Klen... 😰"
+                  "@Andi We... 😰"
                 ]
               ]
             ]
@@ -3604,7 +3604,7 @@
           {
             "m": [
               "~Malamnya",
-              "@Andi Klen, udah ku-push halaman profil 🎉",
+              "@Andi We, udah ku-push halaman profil 🎉",
               "@Andi Tapi ada error di bagian upload foto, pening aku"
             ],
             "c": [
